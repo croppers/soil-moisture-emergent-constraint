@@ -1,0 +1,56 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb_checkpoints
+
+# Environment
+.env
+.venv
+env/
+venv/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project specific
+*.pyc
+.cache/
+
+# Large data files (exclude from repository)
+data/cmip6_tas/
+data/cmip6_evap/
+data/cmip6_snw/
+data/model_data/
+data/snow/
+data/era5_wrf_data/
+data/seasonal_amplitude_data/
+data/percentage_change_data/
+data/regional_global_correlation_data/
+data/timeseries_data/
+data/obs_data/
+
+# Keep only small reference files
+!data/*.csv
+!data/*.md
+
+# Optional CSV outputs
+*.csv
+!data/pr_data.csv
+!data/cmip6_precipitation_trends.csv
