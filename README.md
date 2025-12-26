@@ -167,32 +167,6 @@ Generated figures are saved as high-resolution PNG files:
 - **Resolution:** 300 DPI
 - **Format:** PNG with tight bounding box
 
-## Documentation
-
-- **SCRIPT_INVENTORY.md** - Complete inventory of all Python scripts
-- **SELF_CONTAINED_VERIFICATION.md** - Verification of self-containment
-
-## Storage Requirements
-
-- **Code repository:** ~10-20 MB
-- **Data files (not included):** ~36 GB
-- **Output figures:** ~5-10 MB
-- **Total (with data):** ~36 GB
-
-## Citation
-
-[Add your paper citation here when published]
-
-## License
-
-[Add your license here - e.g., MIT, GPL, CC-BY-4.0, etc.]
-
-## Contact
-
-For questions about the code or data access:
-- [Your name and email]
-- [Lab/Institution website]
-
 ## Acknowledgments
 
 This work uses data from:
