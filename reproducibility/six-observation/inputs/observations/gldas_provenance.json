@@ -1,0 +1,35 @@
+{
+  "dataset": "GLDAS Noah Land Surface Model L4 monthly 0.25 x 0.25 degree v2.1",
+  "dataset_doi": "https://doi.org/10.5067/SXAVCZFAQLNO",
+  "collection": "C1342986036-GES_DISC",
+  "harmony_job_id": "137c95ca-661f-4a7d-82c4-02c6c4fa2fe5",
+  "variable": "SoilMoi0_10cm_inst",
+  "units": "kg m-2",
+  "bounds_west_south_east_north": [
+    -115,
+    32,
+    -100,
+    45
+  ],
+  "month_count": 300,
+  "missing_months": [],
+  "complete": true,
+  "native_valid_cell_count_range": [
+    3109,
+    3109
+  ],
+  "retained_original_harmony_subsets": true,
+  "method": "Read native-grid monthly mean of 0\u201310 cm layer. Mask metadata fill values and nonfinite. Calculate spatial means across valid cells unweighted and cosine(latitude)-weighted, then average for each calendar month across available years. Seasonal amplitude is max minus min of those 12 climatology means.",
+  "mean_kg_m2": {
+    "annual_climatology_mean": 18.509428995290317,
+    "seasonal_amplitude": 9.124864874631504,
+    "peak_month": 2,
+    "trough_month": 7
+  },
+  "mean_coslat_kg_m2": {
+    "annual_climatology_mean": 18.38639414621382,
+    "seasonal_amplitude": 8.899672789485772,
+    "peak_month": 2,
+    "trough_month": 7
+  }
+}

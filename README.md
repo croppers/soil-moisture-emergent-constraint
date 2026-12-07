@@ -2,6 +2,10 @@
 
 Self-contained code repository for generating climate change analysis figures examining soil moisture responses to climate forcing in the Western United States.
 
+## Revised manuscript: reproducible regional analysis
+
+Start with the [six-product reproduction guide](reproducibility/six-observation/README.md). It includes the processed regional inputs, runnable code, and numeric verification for Figures 2, 3, 4, S3, S4, S7, S8 and Table S5. The legacy workflow below remains in place; the new bundle does not reproduce Figure 5.
+
 ## Overview
 
 This repository contains all scripts needed to generate main figures (1-5) and supplemental figures (S1-S4) for soil moisture climate change analysis. The analysis compares CMIP6 climate models with WUS-D3 regional downscaling and observational datasets.
